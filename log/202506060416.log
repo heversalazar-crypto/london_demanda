@@ -1,0 +1,227 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Java HotSpot(TM) 64-Bit Server VM warning: ignoring option MaxPermSize=256m; support was removed in 8.0
+04:16:02,963 INFO  [KarafBoot] Checking to see if org.pentaho.clean.karaf.cache is enabled
+04:16:03,034 INFO  [KarafInstance] 
+*******************************************************************************
+*** Karaf Instance Number: 2 at /Disco1/pentaho/data-integration-ce-8.0.0.0 ***
+***   -28/./system/karaf/caches/kitchen/data-1                              ***
+*** FastBin Provider Port:52902                                             ***
+*** Karaf Port:8803                                                         ***
+*** OSGI Service Port:9052                                                  ***
+*******************************************************************************
+Jun 06, 2025 4:16:03 AM org.apache.karaf.main.Main$KarafLockCallback lockAquired
+INFO: Lock acquired. Setting startlevel to 100
+2025/06/06 04:16:03 - Kitchen - Start of run.
+/opt/pentaho/data-integration-ce-8.0.0.0-28/system/karaf/deploy does not exist, please create it.
+Root path does not exist: /opt/pentaho/data-integration-ce-8.0.0.0-28/system/karaf/deploy
+2025-06-06 04:16:06.130:INFO:oejs.Server:jetty-8.1.15.v20140411
+2025-06-06 04:16:06.178:INFO:oejs.AbstractConnector:Started NIOSocketConnectorWrapper@0.0.0.0:9052
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/core
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/beans
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/parameterized-types
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/security
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/wsdl/
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2005/08/addressing
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2004/08/addressing
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-management (171) [org.apache.cxf.management.InstrumentationManager]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-wsdl (174) [org.apache.cxf.wsdl.WSDLManager]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-xml (176) [org.apache.cxf.binding.xml.XMLBindingFactory, org.apache.cxf.binding.xml.wsdl11.XMLWSDLExtensionLoader]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-soap (177) [org.apache.cxf.binding.soap.SoapBindingFactory, org.apache.cxf.binding.soap.SoapTransportFactory]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/bindings/soap
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-transports-http (178) [org.apache.cxf.transport.http.HTTPTransportFactory, org.apache.cxf.transport.http.HTTPWSDLExtensionLoader, org.apache.cxf.transport.http.policy.HTTPClientAssertionBuilder, org.apache.cxf.transport.http.policy.HTTPServerAssertionBuilder, org.apache.cxf.transport.http.policy.NoOpPolicyInterceptorProvider]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-policy (195) [org.apache.cxf.ws.policy.PolicyEngine, org.apache.cxf.policy.PolicyDataEngine, org.apache.cxf.ws.policy.AssertionBuilderRegistry, org.apache.cxf.ws.policy.PolicyInterceptorProviderRegistry, org.apache.cxf.ws.policy.PolicyBuilder, org.apache.cxf.ws.policy.PolicyAnnotationListener, org.apache.cxf.ws.policy.attachment.ServiceModelPolicyProvider, org.apache.cxf.ws.policy.attachment.external.DomainExpressionBuilderRegistry, org.apache.cxf.ws.policy.attachment.external.EndpointReferenceDomainExpressionBuilder, org.apache.cxf.ws.policy.attachment.external.URIDomainExpressionBuilder, org.apache.cxf.ws.policy.attachment.wsdl11.Wsdl11AttachmentPolicyProvider, org.apache.cxf.ws.policy.mtom.MTOMAssertionBuilder, org.apache.cxf.ws.policy.mtom.MTOMPolicyInterceptorProvider]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/transports/http/configuration
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/simple
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-frontend-jaxws (180) [org.apache.cxf.jaxws.context.WebServiceContextResourceResolver]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxws
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxrs
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxrs-client
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/binding/coloc
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-transports-local (191) [org.apache.cxf.transport.local.LocalTransportFactory]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-object (192) [org.apache.cxf.binding.object.ObjectBindingFactory]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/binding/object
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/policy
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/ns/ws-policy
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2006/07/ws-policy
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2004/09/policy
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2000/09/xmldsig#
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-addr (212) [org.apache.cxf.ws.addressing.policy.AddressingAssertionBuilder, org.apache.cxf.ws.addressing.policy.UsingAddressingAssertionBuilder, org.apache.cxf.ws.addressing.policy.AddressingPolicyInterceptorProvider, org.apache.cxf.ws.addressing.impl.AddressingWSDLExtensionLoader, org.apache.cxf.ws.addressing.WSAddressingFeature$WSAddressingFeatureApplier, org.apache.cxf.ws.addressing.MAPAggregator$MAPAggregatorLoader]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/ws/addressing
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-security (214) [org.apache.cxf.ws.security.policy.WSSecurityPolicyLoader, org.apache.cxf.ws.security.cache.CacheCleanupListener]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-rm (216) [org.apache.cxf.ws.rm.RMManager, org.apache.cxf.ws.rm.policy.RMPolicyInterceptorProvider, org.apache.cxf.ws.rm.policy.RM10AssertionBuilder, org.apache.cxf.ws.rm.policy.RM12AssertionBuilder, org.apache.cxf.ws.rm.policy.WSRMP12PolicyLoader, org.apache.cxf.ws.rm.policy.MC11PolicyLoader, org.apache.cxf.ws.rm.policy.RSPPolicyLoader]
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/ws/rm/manager
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2005/02/rm/policy
+Jun 06, 2025 4:16:06 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-javascript (217) [org.apache.cxf.javascript.JavascriptServerListener]
+Jun 06, 2025 4:16:07 AM org.pentaho.caching.impl.PentahoCacheManagerFactory$RegistrationHandler$1 onSuccess
+INFO: New Caching Service registered
+Jun 06, 2025 4:16:07 AM org.pentaho.caching.impl.PentahoCacheManagerFactory$RegistrationHandler$1 onSuccess
+INFO: New Caching Service registered
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/Disco1/pentaho/data-integration-ce-8.0.0.0-28/launcher/../lib/slf4j-log4j12-1.7.7.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/Disco1/pentaho/data-integration-ce-8.0.0.0-28/plugins/pentaho-big-data-plugin/lib/slf4j-log4j12-1.7.7.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+Jun 06, 2025 4:16:09 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /lineage
+2025/06/06 04:16:09 - Job_london_demanda - Start of job execution
+2025/06/06 04:16:09 - Job_london_demanda - Starting entry [Transformation GSheet]
+2025/06/06 04:16:09 - Transformation GSheet - Loading transformation from XML file [file:///Disco1/pentaho/workspace/londonbi/london_demanda/london_sheet_dem.ktr]
+Jun 06, 2025 4:16:09 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /i18n
+2025/06/06 04:16:10 - Transformation GSheet - Using run configuration [Pentaho local]
+2025/06/06 04:16:10 - Transformation GSheet - Using legacy execution engine
+2025/06/06 04:16:10 - london_sheet - Dispatching started for transformation [london_sheet]
+2025/06/06 04:16:10 - DWH_mapping_tmp_demanda_A.0 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:10 - DWH_mapping_tmp_demanda_A.3 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:10 - DWH_mapping_tmp_demanda_A.2 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:10 - DWH_mapping_tmp_demanda_A.1 - Connected to database [dwh] (commit=10000)
+Jun 06, 2025 4:16:10 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /marketplace
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_2.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_3.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_6.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_1.0 - Reading Sheet, found: 105 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_8.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_5.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_4.0 - Reading Sheet, found: 1235 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_9.0 - Reading Sheet, found: 2981 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_10.0 - Reading Sheet, found: 2981 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_11.0 - Reading Sheet, found: 2981 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_7.0 - Reading Sheet, found: 6069 rows
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_1.0 - Finished reading last row 105 / 105
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_1.0 - Finished processing (I=0, O=0, R=0, W=104, U=0, E=0)
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_2.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:12 - Google Sheets Input_Demanda_2.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_3.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_3.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_5.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_5.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_4.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_4.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_6.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_6.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_11.0 - Finished reading last row 2981 / 2981
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_11.0 - Finished processing (I=0, O=0, R=0, W=2980, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_8.0 - Finished reading last row 1235 / 1235
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_8.0 - Finished processing (I=0, O=0, R=0, W=1234, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_9.0 - Finished reading last row 2981 / 2981
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_9.0 - Finished processing (I=0, O=0, R=0, W=2980, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_10.0 - Finished reading last row 2981 / 2981
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_10.0 - Finished processing (I=0, O=0, R=0, W=2980, U=0, E=0)
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_7.0 - Finished reading last row 6069 / 6069
+2025/06/06 04:16:13 - Google Sheets Input_Demanda_7.0 - Finished processing (I=0, O=0, R=0, W=6068, U=0, E=0)
+2025/06/06 04:16:13 - DWH_mapping_tmp_demanda_A.0 - Finished processing (I=0, O=5632, R=5632, W=5632, U=0, E=0)
+2025/06/06 04:16:13 - DWH_mapping_tmp_demanda_A.3 - Finished processing (I=0, O=5626, R=5626, W=5626, U=0, E=0)
+2025/06/06 04:16:13 - DWH_mapping_tmp_demanda_A.1 - Finished processing (I=0, O=5632, R=5632, W=5632, U=0, E=0)
+2025/06/06 04:16:13 - DWH_mapping_tmp_demanda_A.2 - Finished processing (I=0, O=5626, R=5626, W=5626, U=0, E=0)
+2025/06/06 04:16:13 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2025/06/06 04:16:13 - Job_london_demanda - Starting entry [Transformation]
+2025/06/06 04:16:13 - Transformation - Loading transformation from XML file [file:///Disco1/pentaho/workspace/londonbi/london_demanda/london_load_dem.ktr]
+2025/06/06 04:16:13 - Transformation - Using run configuration [Pentaho local]
+2025/06/06 04:16:13 - Transformation - Using legacy execution engine
+2025/06/06 04:16:13 - london_load - Dispatching started for transformation [london_load]
+2025/06/06 04:16:13 - DWH_catalog_ldn_demanda.2 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:13 - DWH_catalog_ldn_demanda.1 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:13 - DWH_catalog_ldn_demanda.3 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:13 - DWH_catalog_ldn_demanda.0 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - Table input_tmp_demanda_GT.0 - Finished reading query, closing connection.
+2025/06/06 04:16:14 - Table input_tmp_demanda_GT.0 - Finished processing (I=22516, O=0, R=0, W=22516, U=0, E=0)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda.0 - Finished processing (I=0, O=5629, R=5629, W=5629, U=0, E=0)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda.3 - Finished processing (I=0, O=5629, R=5629, W=5629, U=0, E=0)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda.2 - Finished processing (I=0, O=5629, R=5629, W=5629, U=0, E=0)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda.1 - Finished processing (I=0, O=5629, R=5629, W=5629, U=0, E=0)
+2025/06/06 04:16:14 - Job_london_demanda - Starting entry [Transformation Aditional]
+2025/06/06 04:16:14 - Transformation Aditional - Loading transformation from XML file [file:///Disco1/pentaho/workspace/londonbi/london_demanda/london_sheet_dem_2.ktr]
+2025/06/06 04:16:14 - Transformation Aditional - Using run configuration [Pentaho local]
+2025/06/06 04:16:14 - Transformation Aditional - Using legacy execution engine
+2025/06/06 04:16:14 - london_sheet_dem_2 - Dispatching started for transformation [london_sheet_dem_2]
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_tuboacero.1 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_tuboacero.3 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_tuboacero.0 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_linea_base.0 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_linea_base.1 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_linea_base.2 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_depuracion.0 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_linea_base.3 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_depuracion.2 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_tuboacero.2 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_depuracion.1 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:14 - DWH_catalog_ldn_demanda_depuracion.3 - Connected to database [dwh] (commit=10000)
+2025/06/06 04:16:15 - Gsheet_demanda_depuracion.0 - Reading Sheet, found: 4428 rows
+2025/06/06 04:16:16 - Gsheet_demanda_tuboacero.0 - Reading Sheet, found: 4884 rows
+2025/06/06 04:16:21 - Gsheet_demanda_linea_base.0 - Reading Sheet, found: 73977 rows
+2025/06/06 04:16:21 - Gsheet_demanda_depuracion.0 - Finished reading last row 4428 / 4428
+2025/06/06 04:16:21 - Gsheet_demanda_depuracion.0 - Finished processing (I=0, O=0, R=0, W=4427, U=0, E=0)
+2025/06/06 04:16:21 - DWH_catalog_ldn_demanda_depuracion.1 - Finished processing (I=0, O=1107, R=1107, W=1107, U=0, E=0)
+2025/06/06 04:16:21 - DWH_catalog_ldn_demanda_depuracion.2 - Finished processing (I=0, O=1107, R=1107, W=1107, U=0, E=0)
+2025/06/06 04:16:21 - DWH_catalog_ldn_demanda_depuracion.0 - Finished processing (I=0, O=1107, R=1107, W=1107, U=0, E=0)
+2025/06/06 04:16:22 - DWH_catalog_ldn_demanda_depuracion.3 - Finished processing (I=0, O=1106, R=1106, W=1106, U=0, E=0)
+2025/06/06 04:16:22 - Gsheet_demanda_tuboacero.0 - Finished reading last row 4884 / 4884
+2025/06/06 04:16:22 - Gsheet_demanda_tuboacero.0 - Finished processing (I=0, O=0, R=0, W=4883, U=0, E=0)
+2025/06/06 04:16:22 - DWH_catalog_ldn_demanda_tuboacero.0 - Finished processing (I=0, O=1221, R=1221, W=1221, U=0, E=0)
+2025/06/06 04:16:22 - DWH_catalog_ldn_demanda_tuboacero.3 - Finished processing (I=0, O=1220, R=1220, W=1220, U=0, E=0)
+2025/06/06 04:16:22 - DWH_catalog_ldn_demanda_tuboacero.2 - Finished processing (I=0, O=1221, R=1221, W=1221, U=0, E=0)
+2025/06/06 04:16:22 - DWH_catalog_ldn_demanda_tuboacero.1 - Finished processing (I=0, O=1221, R=1221, W=1221, U=0, E=0)
+2025/06/06 04:16:23 - Gsheet_demanda_linea_base.0 - Finished reading last row 73977 / 73977
+2025/06/06 04:16:23 - Gsheet_demanda_linea_base.0 - Finished processing (I=0, O=0, R=0, W=73976, U=0, E=0)
+2025/06/06 04:16:23 - DWH_catalog_ldn_demanda_linea_base.0 - Finished processing (I=0, O=18494, R=18494, W=18494, U=0, E=0)
+2025/06/06 04:16:23 - DWH_catalog_ldn_demanda_linea_base.2 - Finished processing (I=0, O=18494, R=18494, W=18494, U=0, E=0)
+2025/06/06 04:16:23 - DWH_catalog_ldn_demanda_linea_base.1 - Finished processing (I=0, O=18494, R=18494, W=18494, U=0, E=0)
+2025/06/06 04:16:23 - DWH_catalog_ldn_demanda_linea_base.3 - Finished processing (I=0, O=18494, R=18494, W=18494, U=0, E=0)
+2025/06/06 04:16:23 - Job_london_demanda - Starting entry [Success]
+2025/06/06 04:16:23 - Job_london_demanda - Starting entry [EndSuccess]
+2025/06/06 04:16:25 - Job_london_demanda - Finished job entry [EndSuccess] (result=[true])
+2025/06/06 04:16:25 - Job_london_demanda - Finished job entry [Success] (result=[true])
+2025/06/06 04:16:25 - Job_london_demanda - Finished job entry [Transformation Aditional] (result=[true])
+2025/06/06 04:16:25 - Job_london_demanda - Finished job entry [Transformation] (result=[true])
+2025/06/06 04:16:25 - Job_london_demanda - Finished job entry [Transformation GSheet] (result=[true])
+2025/06/06 04:16:25 - Job_london_demanda - Job execution finished
+2025/06/06 04:16:25 - Kitchen - Finished!
+2025/06/06 04:16:25 - Kitchen - Start=2025/06/06 04:16:03.842, Stop=2025/06/06 04:16:25.368
+2025/06/06 04:16:25 - Kitchen - Processing ended after 21 seconds.

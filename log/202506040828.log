@@ -1,0 +1,234 @@
+#######################################################################
+WARNING:  no libwebkitgtk-1.0 detected, some features will be unavailable
+    Consider installing the package with apt-get or yum.
+    e.g. 'sudo apt-get install libwebkitgtk-1.0-0'
+#######################################################################
+Java HotSpot(TM) 64-Bit Server VM warning: ignoring option MaxPermSize=256m; support was removed in 8.0
+08:28:36,280 INFO  [KarafBoot] Checking to see if org.pentaho.clean.karaf.cache is enabled
+08:28:36,357 INFO  [KarafInstance] 
+*******************************************************************************
+*** Karaf Instance Number: 1 at /Disco1/pentaho/data-integration-ce-8.0.0.0 ***
+***   -28/./system/karaf/caches/kitchen/data-1                              ***
+*** FastBin Provider Port:52901                                             ***
+*** Karaf Port:8802                                                         ***
+*** OSGI Service Port:9051                                                  ***
+*******************************************************************************
+Jun 04, 2025 8:28:36 AM org.apache.karaf.main.Main$KarafLockCallback lockAquired
+INFO: Lock acquired. Setting startlevel to 100
+2025/06/04 08:28:37 - Kitchen - Start of run.
+/opt/pentaho/data-integration-ce-8.0.0.0-28/system/karaf/deploy does not exist, please create it.
+Root path does not exist: /opt/pentaho/data-integration-ce-8.0.0.0-28/system/karaf/deploy
+2025-06-04 08:28:39.530:INFO:oejs.Server:jetty-8.1.15.v20140411
+2025-06-04 08:28:39.570:INFO:oejs.AbstractConnector:Started NIOSocketConnectorWrapper@0.0.0.0:9051
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/core
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/beans
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/parameterized-types
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/configuration/security
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/wsdl/
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2005/08/addressing
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2004/08/addressing
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-management (171) [org.apache.cxf.management.InstrumentationManager]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-wsdl (174) [org.apache.cxf.wsdl.WSDLManager]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-xml (176) [org.apache.cxf.binding.xml.XMLBindingFactory, org.apache.cxf.binding.xml.wsdl11.XMLWSDLExtensionLoader]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-soap (177) [org.apache.cxf.binding.soap.SoapBindingFactory, org.apache.cxf.binding.soap.SoapTransportFactory]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/bindings/soap
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-transports-http (178) [org.apache.cxf.transport.http.HTTPTransportFactory, org.apache.cxf.transport.http.HTTPWSDLExtensionLoader, org.apache.cxf.transport.http.policy.HTTPClientAssertionBuilder, org.apache.cxf.transport.http.policy.HTTPServerAssertionBuilder, org.apache.cxf.transport.http.policy.NoOpPolicyInterceptorProvider]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-policy (195) [org.apache.cxf.ws.policy.PolicyEngine, org.apache.cxf.policy.PolicyDataEngine, org.apache.cxf.ws.policy.AssertionBuilderRegistry, org.apache.cxf.ws.policy.PolicyInterceptorProviderRegistry, org.apache.cxf.ws.policy.PolicyBuilder, org.apache.cxf.ws.policy.PolicyAnnotationListener, org.apache.cxf.ws.policy.attachment.ServiceModelPolicyProvider, org.apache.cxf.ws.policy.attachment.external.DomainExpressionBuilderRegistry, org.apache.cxf.ws.policy.attachment.external.EndpointReferenceDomainExpressionBuilder, org.apache.cxf.ws.policy.attachment.external.URIDomainExpressionBuilder, org.apache.cxf.ws.policy.attachment.wsdl11.Wsdl11AttachmentPolicyProvider, org.apache.cxf.ws.policy.mtom.MTOMAssertionBuilder, org.apache.cxf.ws.policy.mtom.MTOMPolicyInterceptorProvider]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/transports/http/configuration
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/simple
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-frontend-jaxws (180) [org.apache.cxf.jaxws.context.WebServiceContextResourceResolver]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxws
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxrs
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/jaxrs-client
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/binding/coloc
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-transports-local (191) [org.apache.cxf.transport.local.LocalTransportFactory]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-bindings-object (192) [org.apache.cxf.binding.object.ObjectBindingFactory]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/blueprint/binding/object
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/policy
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/ns/ws-policy
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2006/07/ws-policy
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2004/09/policy
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-secext-1.0.xsd
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://www.w3.org/2000/09/xmldsig#
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://docs.oasis-open.org/ws-sx/ws-securitypolicy/200702
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-addr (212) [org.apache.cxf.ws.addressing.policy.AddressingAssertionBuilder, org.apache.cxf.ws.addressing.policy.UsingAddressingAssertionBuilder, org.apache.cxf.ws.addressing.policy.AddressingPolicyInterceptorProvider, org.apache.cxf.ws.addressing.impl.AddressingWSDLExtensionLoader, org.apache.cxf.ws.addressing.WSAddressingFeature$WSAddressingFeatureApplier, org.apache.cxf.ws.addressing.MAPAggregator$MAPAggregatorLoader]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/ws/addressing
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-security (214) [org.apache.cxf.ws.security.policy.WSSecurityPolicyLoader, org.apache.cxf.ws.security.cache.CacheCleanupListener]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-ws-rm (216) [org.apache.cxf.ws.rm.RMManager, org.apache.cxf.ws.rm.policy.RMPolicyInterceptorProvider, org.apache.cxf.ws.rm.policy.RM10AssertionBuilder, org.apache.cxf.ws.rm.policy.RM12AssertionBuilder, org.apache.cxf.ws.rm.policy.WSRMP12PolicyLoader, org.apache.cxf.ws.rm.policy.MC11PolicyLoader, org.apache.cxf.ws.rm.policy.RSPPolicyLoader]
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://cxf.apache.org/ws/rm/manager
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.blueprint.NamespaceHandlerRegisterer register
+INFO: Registered blueprint namespace handler for http://schemas.xmlsoap.org/ws/2005/02/rm/policy
+Jun 04, 2025 8:28:40 AM org.apache.cxf.bus.osgi.CXFExtensionBundleListener addExtensions
+INFO: Adding the extensions from bundle org.apache.cxf.cxf-rt-javascript (217) [org.apache.cxf.javascript.JavascriptServerListener]
+Jun 04, 2025 8:28:40 AM org.pentaho.caching.impl.PentahoCacheManagerFactory$RegistrationHandler$1 onSuccess
+INFO: New Caching Service registered
+Jun 04, 2025 8:28:40 AM org.pentaho.caching.impl.PentahoCacheManagerFactory$RegistrationHandler$1 onSuccess
+INFO: New Caching Service registered
+SLF4J: Class path contains multiple SLF4J bindings.
+SLF4J: Found binding in [jar:file:/Disco1/pentaho/data-integration-ce-8.0.0.0-28/launcher/../lib/slf4j-log4j12-1.7.7.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: Found binding in [jar:file:/Disco1/pentaho/data-integration-ce-8.0.0.0-28/plugins/pentaho-big-data-plugin/lib/slf4j-log4j12-1.7.7.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J: See http://www.slf4j.org/codes.html#multiple_bindings for an explanation.
+SLF4J: Actual binding is of type [org.slf4j.impl.Log4jLoggerFactory]
+Jun 04, 2025 8:28:42 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /lineage
+Jun 04, 2025 8:28:42 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /i18n
+2025/06/04 08:28:42 - Job_london_demanda - Start of job execution
+2025/06/04 08:28:42 - Job_london_demanda - Job_london_demanda
+Jun 04, 2025 8:28:43 AM org.apache.cxf.endpoint.ServerImpl initDestination
+INFO: Setting the server's publish address to be /marketplace
+2025/06/04 10:00:44 - Job_london_demanda - Starting entry [Transformation GSheet]
+2025/06/04 10:00:44 - Carte - Installing timer to purge stale objects after 1440 minutes.
+2025/06/04 10:00:44 - Transformation GSheet - Loading transformation from XML file [file:///Disco1/pentaho/workspace/londonbi/london_demanda/london_sheet_dem.ktr]
+2025/06/04 10:00:44 - Transformation GSheet - Using run configuration [Pentaho local]
+2025/06/04 10:00:44 - Transformation GSheet - Using legacy execution engine
+2025/06/04 10:00:44 - london_sheet - Dispatching started for transformation [london_sheet]
+2025/06/04 10:00:44 - DWH_mapping_tmp_demanda_A.1 - Connected to database [dwh] (commit=10000)
+2025/06/04 10:00:44 - DWH_mapping_tmp_demanda_A.2 - Connected to database [dwh] (commit=10000)
+2025/06/04 10:00:44 - DWH_mapping_tmp_demanda_A.0 - Connected to database [dwh] (commit=10000)
+2025/06/04 10:00:44 - DWH_mapping_tmp_demanda_A.3 - Connected to database [dwh] (commit=10000)
+2025/06/04 10:00:45 - Google Sheets Input_Demanda_3.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:45 - Google Sheets Input_Demanda_2.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Error: for worksheet : BD_Octavio in spreadsheet :1h72pRSlXfzMJFrgp_LG0t3cFJ7FUXLGLwbFhSt-eRKo400 Bad Request
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - GET https://sheets.googleapis.com/v4/spreadsheets/1h72pRSlXfzMJFrgp_LG0t3cFJ7FUXLGLwbFhSt-eRKo/values/BD_Octavio
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "code": 400,
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "errors": [
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -     {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "domain": "global",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "reason": "badRequest"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -     }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   ],
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "status": "INVALID_ARGUMENT"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : com.google.api.client.googleapis.json.GoogleJsonResponseException: 400 Bad Request
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - GET https://sheets.googleapis.com/v4/spreadsheets/1h72pRSlXfzMJFrgp_LG0t3cFJ7FUXLGLwbFhSt-eRKo/values/BD_Octavio
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "code": 400,
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "errors": [
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -     {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "domain": "global",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -       "reason": "badRequest"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -     }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   ],
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 -   "status": "INVALID_ARGUMENT"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.json.GoogleJsonResponseException.from(GoogleJsonResponseException.java:146)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.json.AbstractGoogleJsonClientRequest.newExceptionOnError(AbstractGoogleJsonClientRequest.java:118)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.json.AbstractGoogleJsonClientRequest.newExceptionOnError(AbstractGoogleJsonClientRequest.java:37)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest$1.interceptResponse(AbstractGoogleClientRequest.java:428)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:1111)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:514)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:455)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:565)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at org.pentaho.di.trans.steps.pentahogooglesheets.PentahoGoogleSheetsPluginInput.init(PentahoGoogleSheetsPluginInput.java:106)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at org.pentaho.di.trans.step.StepInitThread.run(StepInitThread.java:69)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - 	at java.lang.Thread.run(Unknown Source)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_9.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Error initializing step [Google Sheets Input_Demanda_9]
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Error: for worksheet : BD_Octavio in spreadsheet :1dsrfG6iZZUPT_uZDIIUfbrRcFz4UkmTKPSayoAU9Rus400 Bad Request
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - GET https://sheets.googleapis.com/v4/spreadsheets/1dsrfG6iZZUPT_uZDIIUfbrRcFz4UkmTKPSayoAU9Rus/values/BD_Octavio
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "code": 400,
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "errors": [
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -     {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "domain": "global",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "reason": "badRequest"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -     }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   ],
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "status": "INVALID_ARGUMENT"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : com.google.api.client.googleapis.json.GoogleJsonResponseException: 400 Bad Request
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - GET https://sheets.googleapis.com/v4/spreadsheets/1dsrfG6iZZUPT_uZDIIUfbrRcFz4UkmTKPSayoAU9Rus/values/BD_Octavio
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "code": 400,
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "errors": [
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -     {
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "domain": "global",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -       "reason": "badRequest"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -     }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   ],
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "message": "Unable to parse range: BD_Octavio",
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 -   "status": "INVALID_ARGUMENT"
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - }
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.json.GoogleJsonResponseException.from(GoogleJsonResponseException.java:146)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.json.AbstractGoogleJsonClientRequest.newExceptionOnError(AbstractGoogleJsonClientRequest.java:118)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.json.AbstractGoogleJsonClientRequest.newExceptionOnError(AbstractGoogleJsonClientRequest.java:37)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest$1.interceptResponse(AbstractGoogleClientRequest.java:428)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.http.HttpRequest.execute(HttpRequest.java:1111)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:514)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.executeUnparsed(AbstractGoogleClientRequest.java:455)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at com.google.api.client.googleapis.services.AbstractGoogleClientRequest.execute(AbstractGoogleClientRequest.java:565)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at org.pentaho.di.trans.steps.pentahogooglesheets.PentahoGoogleSheetsPluginInput.init(PentahoGoogleSheetsPluginInput.java:106)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at org.pentaho.di.trans.step.StepInitThread.run(StepInitThread.java:69)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - 	at java.lang.Thread.run(Unknown Source)
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_1.0 - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Error initializing step [Google Sheets Input_Demanda_1]
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_5.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_6.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_8.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_4.0 - Reading Sheet, found: 1235 rows
+2025/06/04 10:00:46 - Google Sheets Input_Demanda_7.0 - Reading Sheet, found: 6069 rows
+2025/06/04 10:00:46 - london_sheet - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Step [Google Sheets Input_Demanda_1.0] failed to initialize!
+2025/06/04 10:00:46 - london_sheet - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Step [Google Sheets Input_Demanda_9.0] failed to initialize!
+2025/06/04 10:00:46 - Transformation GSheet - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Unable to prepare for execution of the transformation
+2025/06/04 10:00:46 - Transformation GSheet - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : org.pentaho.di.core.exception.KettleException: 
+2025/06/04 10:00:46 - Transformation GSheet - We failed to initialize at least one step.  Execution can not begin!
+2025/06/04 10:00:46 - Transformation GSheet - 
+2025/06/04 10:00:46 - Transformation GSheet - 
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.trans.Trans.prepareExecution(Trans.java:1163)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.trans.Trans.execute(Trans.java:627)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.job.entries.trans.JobEntryTrans.execute(JobEntryTrans.java:1157)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.job.Job.execute(Job.java:732)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.job.Job.execute(Job.java:873)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.job.Job.execute(Job.java:547)
+2025/06/04 10:00:46 - Transformation GSheet - 	at org.pentaho.di.job.Job.run(Job.java:436)
+2025/06/04 10:00:46 - Job_london_demanda - Finished job entry [Transformation GSheet] (result=[false])
+2025/06/04 10:00:46 - Job_london_demanda - Job execution finished
+2025/06/04 10:00:46 - Kitchen - Finished!
+2025/06/04 10:00:46 - Kitchen - ERROR (version 8.0.0.0-28, build 8.0.0.0-28 from 2017-11-05 07.27.50 by buildguy) : Finished with errors
+2025/06/04 10:00:46 - Kitchen - Start=2025/06/04 08:28:37.124, Stop=2025/06/04 10:00:46.389
+2025/06/04 10:00:46 - Kitchen - Processing ended after 1 hours, 32 minutes and 9 seconds (5529 seconds total).

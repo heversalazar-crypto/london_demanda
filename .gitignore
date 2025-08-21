@@ -1,0 +1,7 @@
+gsheet/*.json
+*.env
+
+gsheet/*.json
+*.log
+*.env
+ git add .gitignore
